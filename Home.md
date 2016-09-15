@@ -2,15 +2,14 @@
 
 allprojects {
 		repositories {
-			...
-			maven { url "https://jitpack.io" }
+		maven { url "https://jitpack.io" }
 		}
 	}``
 
 ** Add the dependency**
 
-dependencies {
-	        compile 'com.github.prasannakumark:couchbase-lite-android:v1'
-	}
+`dependencies {`
+	        `compile 'com.github.prasannakumark:couchbase-lite-android:v1'`
+	`}`
 
 
